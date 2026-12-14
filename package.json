@@ -1,0 +1,10 @@
+
+{
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.2.3"
+  }
+}
